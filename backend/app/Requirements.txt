@@ -1,0 +1,10 @@
+Flask==3.0.0
+flask-cors==4.0.0
+flask-sqlalchemy==3.1.1
+python-dotenv==1.0.0
+openai==0.28.0  
+langchain==0.0.346
+google-search-results==2.4.2
+chromadb==0.4.18
+requests==2.31.0
+pydantic==2.5.0
